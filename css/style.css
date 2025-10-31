@@ -1,0 +1,361 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.baslik {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 15px;
+    background-color: rgba(248, 248, 248, 0.8);
+    border-bottom: 1px solid #ddd;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    margin-left: 175px;
+}
+
+.logo img {
+    height: 70px;
+}
+
+.telefon {
+    margin-right: 175px;
+    display: flex;
+    align-items: center;
+}
+
+.telefon a {
+    color: black;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.telefon a:hover {
+    color: black;
+    transform: scale(1.1);
+}
+
+.telefon a i {
+    margin-right: 8px;
+    color: black;
+}
+
+.telefon p {
+    margin: 0;
+}
+
+.owl-carousel .oge {
+    height: calc(97vh - 70px);
+    color: #FFF;
+    text-align: center;
+    position: relative;
+}
+
+.oge img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.oge-icerik {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.icerik {
+    padding-top: 70px;
+    margin-top: -70px;
+}
+
+.biz-kimiz {
+    display: flex;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.biz-kimiz img {
+    width: 40%;
+    height: auto;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.biz-kimiz img:hover {
+    transform: scale(1.1);
+}
+
+.biz-kimiz-metin {
+    width: 50%;
+    padding-left: 80px;
+}
+
+.biz-kimiz-metin h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.biz-kimiz-metin p {
+    font-size: 1em;
+    color: #666;
+    max-width: 70%;
+}
+
+.biz-kimiz-metin h3 {
+    font-size: 1.5em;
+    margin-top: 20px;
+}
+
+.cizgi {
+    width: 150px;
+    height: 4px;
+    background-color: #4a90e2;
+    margin: 20px auto;
+}
+
+.hizmetler {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hizmetler h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.hizmet {
+    display: inline-block;
+    width: 22%;
+    margin: 1%;
+    vertical-align: top;
+}
+
+.hizmet i {
+    font-size: 50px;
+    margin-bottom: 10px;
+    color: #4a90e2;
+}
+
+.hizmet h3 {
+    font-size: 1.5em;
+    margin: 10px 0;
+}
+
+.hizmet p {
+    font-size: 1em;
+    color: #666;
+}
+
+.galeri {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.galeri h3 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #4a90e2;
+}
+
+.galeri h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.galeri img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    margin: 10px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.galeri img:hover {
+    transform: scale(1.1);
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-icerik {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+}
+
+.modal-icerik, #caption {
+    animation-name: zoom;
+    animation-duration: 0.6s;
+}
+
+@keyframes zoom {
+    from {transform: scale(0)}
+    to {transform: scale(1)}
+}
+
+.kapat {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.kapat:hover,
+.kapat:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.yorumlar {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.yorumlar h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #4a90e2;
+}
+
+.yorum {
+    display: inline-block;
+    width: 30%;
+    margin: 1%;
+    vertical-align: top;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+.yorum p {
+    font-size: 1em;
+    color: #666;
+}
+
+.yorum h3 {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+.yorum img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-top: 10px;
+}
+
+.footer {
+    background-color: #f8f8f8;
+    color: black;
+    text-align: center;
+    padding: 40px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    animation: slideUp 1s ease-in-out;
+}
+
+.footer .footer-bolum {
+    padding: 0 20px;
+}
+
+.footer .footer-bolum h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.footer .footer-bolum p {
+    margin: 0;
+    font-size: 1em;
+}
+
+.footer .footer-bolum a {
+    color: black;
+    text-decoration: none;
+    display: block;
+    margin: 5px 0;
+}
+
+.footer .footer-bolum a:hover {
+    text-decoration: underline;
+}
+
+.footer .footer-alt {
+    margin-top: 20px;
+    font-size: 0.9em;
+    width: 100%;
+    text-align: center;
+}
+
+.yukari-kaydir {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 10px 15px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+}
+
+.yukari-kaydir i {
+    font-size: 20px;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.footer .gezinti-oge a, .footer .gezinti-oge span {
+    color: black;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer .gezinti-oge a:hover, .footer .gezinti-oge span:hover {
+    transform: scale(1.1);
+    color: black;
+}
+
+.fas.fa-question-circle {
+    color: blue;
+}
